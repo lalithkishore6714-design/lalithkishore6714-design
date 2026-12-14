@@ -29,9 +29,9 @@ AI & Machine Learning Developer focused on building end-to-end Computer Vision, 
 
 Certification	Issuer	Credential
 Machine Learning Specialization
-	DeepLearning.AI & Stanford Online (Andrew Ng)	View Certificate
+	DeepLearning.AI & Stanford Online (Andrew Ng)
 The LLM Course: Fundamentals of LLMs
-	Hugging Face	View Certificate
+	Hugging Face
 
 
 📈 Currently Learning & Building
