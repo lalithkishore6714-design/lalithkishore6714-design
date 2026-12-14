@@ -5,7 +5,7 @@ AI & Machine Learning Developer focused on building end-to-end Computer Vision, 
 
 🛠️ Tech Stack & Core Skills
 
-• Deep Learning & NLP: PyTorch, TensorFlow, Keras, Hugging Face Transformers (DistilBERT, MobileNetV3), Tokenization, Transfer Learning & Fine-Tuning
+• Deep Learning & NLP: PyTorch, TensorFlow, Keras, KerasHub, Hugging Face Transformers (DistilBERT, MobileNetV3), Tokenization, Transfer Learning & Fine-Tuning
 • Model Optimization & Inference: TFLite Quantization, ONNX, Confidence-Based Escalation, CPU/GPU Inference
 • Backend & Data Engineering: Python, FastAPI, Pydantic, REST APIs, SQL, NumPy, Pandas, Scikit-Learn, Git/GitHub
 
@@ -14,7 +14,7 @@ AI & Machine Learning Developer focused on building end-to-end Computer Vision, 
 
 1. 🎫 SupportFlow AI — Multi-Task Ticket Triage & Urgency Router
 
-• Architecture: Fine-tuned a custom Two-Head DistilBERT Transformer (6 layers, 768 hidden dim) with parallel Dense softmax output heads to jointly predict Department Routing and Urgency Priority.
+• Architecture: Fine-tuned a custom Two-Head DistilBERT Transformer (6 layers, 768 hidden dim) with parallel Dense softmax output heads to jointly predict Department Routing (5 classes) and Urgency Priority (4 classes).
 • Production Features: Automated SLA response timers, human-in-the-loop confidence thresholding (< 65%), and real-time inference via FastAPI (/triage).
 • Stack: TensorFlow · KerasHub · DistilBERT · FastAPI · Pydantic
 
@@ -23,6 +23,16 @@ AI & Machine Learning Developer focused on building end-to-end Computer Vision, 
 • Architecture: Fine-tuned MobileNetV3Small via transfer learning on 87,000+ plant leaf images across 38 disease classes.
 • Production Features: Compressed model weights using TensorFlow Lite (TFLite) quantization for fast, low-memory CPU inference served through FastAPI (/predict).
 • Stack: TensorFlow · MobileNetV3 · TFLite · FastAPI · Computer Vision
+
+🏆 Certifications
+
+
+Certification	Issuer	Credential
+Machine Learning Specialization
+	DeepLearning.AI & Stanford Online (Andrew Ng)	View Certificate
+The LLM Course: Fundamentals of LLMs
+	Hugging Face	View Certificate
+
 
 📈 Currently Learning & Building
 
