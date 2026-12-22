@@ -28,10 +28,13 @@ AI & Machine Learning Developer focused on building end-to-end Computer Vision, 
 
 
 Certification	Issuer	Credential
-Machine Learning Specialization
-	DeepLearning.AI & Stanford Online (Andrew Ng)
-The LLM Course: Fundamentals of LLMs
-	Hugging Face
+ 🏆 Certifications
+
+| Certification | Issuer | Credential |
+| :--- | :--- | :--- |
+| **Machine Learning Specialization** | DeepLearning.AI & Stanford Online (Andrew Ng) | [View Certificate](<./MACHINE LEARNING SPECIALIZATION.png>) |
+| **The LLM Course: Fundamentals of LLMs** | Hugging Face | [View Certificate](<./FUNDAMENTALS OF LLMS.webp>) |
+| **The LLM Course: Fine-tuning Language Models** | Hugging Face | [View Certificate](./Lalith_Kishore_M_HuggingFace_FineTuning_Certificate.pdf) |
 
 
 📈 Currently Learning & Building
