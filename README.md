@@ -1,44 +1,37 @@
 Hi, I'm Lalith Kishore M 👋
 
-AI & Machine Learning Developer focused on building end-to-end Computer Vision, NLP Transformers, and Production FastAPI Microservices.
-📍 Based in Kochi, India | 🎓 Completed Machine Learning Specialization (DeepLearning.AI) & Hugging Face LLM Course (Fundamentals)
-
-🛠️ Tech Stack & Core Skills
-
-• Deep Learning & NLP: PyTorch, TensorFlow, Keras, KerasHub, Hugging Face Transformers (DistilBERT, MobileNetV3), Tokenization, Transfer Learning & Fine-Tuning
-• Model Optimization & Inference: TFLite Quantization, ONNX, Confidence-Based Escalation, CPU/GPU Inference
-• Backend & Data Engineering: Python, FastAPI, Pydantic, REST APIs, SQL, NumPy, Pandas, Scikit-Learn, Git/GitHub
-
-🚀 Featured AI Engineering Projects
+AI & Machine Learning Engineer focused on building, fine-tuning, and deploying low-latency NLP, Computer Vision, and LLM security microservices with PyTorch, TensorFlow, Hugging Face Transformers, and FastAPI.
 
 
-1. 🎫 SupportFlow AI — Multi-Task Ticket Triage & Urgency Router
+🛠️ Tech Stack
 
-• Architecture: Fine-tuned a custom Two-Head DistilBERT Transformer (6 layers, 768 hidden dim) with parallel Dense softmax output heads to jointly predict Department Routing (5 classes) and Urgency Priority (4 classes).
-• Production Features: Automated SLA response timers, human-in-the-loop confidence thresholding (< 65%), and real-time inference via FastAPI (/triage).
-• Stack: TensorFlow · KerasHub · DistilBERT · FastAPI · Pydantic
+• Languages: Python, SQL, C
+• Deep Learning & LLMs: PyTorch, TensorFlow, Keras, KerasHub, Hugging Face Transformers, Scikit-Learn
+• Optimization & Serving: Dynamic INT8 Quantization, TFLite Post-Training Quantization, FastAPI, Pydantic, Uvicorn, Streamlit
+• Tools: Git, GitHub, Google Colab, Linux
 
-2. 🌿 CropGuard AI — Edge-Optimized Plant Disease Detection API
+🚀 Featured Projects
 
-• Architecture: Fine-tuned MobileNetV3Small via transfer learning on 87,000+ plant leaf images across 38 disease classes.
-• Production Features: Compressed model weights using TensorFlow Lite (TFLite) quantization for fast, low-memory CPU inference served through FastAPI (/predict).
-• Stack: TensorFlow · MobileNetV3 · TFLite · FastAPI · Computer Vision
+
+Project	Architecture & Stack	Key Highlights
+🛡️ PromptVex — LLM Firewall
+	PyTorch, DistilRoBERTa, Dynamic INT8, FastAPI, Hugging Face Hub	Fine-tuned in native PyTorch (90.5% val acc, 1.00 precision); 1.62x faster CPU inference (64.3 ms → 39.6 ms) blocking prompt injections in /scan & /chat (Model)
+🎫 SupportFlow AI
+	TensorFlow, KerasHub, Two-Head DistilBERT, FastAPI	Multi-task Transformer routing ticket department & urgency in one forward pass with <65% confidence human escalation and SLA timers
+🌿 CropGuard AI
+	TensorFlow, MobileNetV3Small, TFLite Quantization, FastAPI	Plant disease classifier trained on 87,000+ leaf images across 38 classes and compressed via TFLite quantization for fast local CPU inference
+
+🚀 Featured ProjectsExport to Sheets
 
 🏆 Certifications
 
 
 Certification	Issuer	Credential
- 🏆 Certifications
+Machine Learning Specialization
+	DeepLearning.AI & Stanford Online (Andrew Ng)	View Certificate
+The LLM Course: Fundamentals of LLMs
+	Hugging Face	View Certificate
+The LLM Course: Fine-tuning Language Models
+	Hugging Face	View Certificate
 
-| Certification | Issuer | Credential |
-| :--- | :--- | :--- |
-| **Machine Learning Specialization** | DeepLearning.AI & Stanford Online (Andrew Ng) | [View Certificate](<./MACHINE LEARNING SPECIALIZATION.png>) |
-| **The LLM Course: Fundamentals of LLMs** | Hugging Face | [View Certificate](<./FUNDAMENTALS OF LLMS.webp>) |
-| **The LLM Course: Fine-tuning Language Models** | Hugging Face | [View Certificate](./Lalith_Kishore_M_HuggingFace_FineTuning_Certificate.pdf) |
-
-
-📈 Currently Learning & Building
-
-• Mastering PyTorch & Hugging Face Transformer Fine-Tuning
-• Moving into LLMs, Embeddings, Vector Databases (FAISS/Qdrant), and RAG Systems
-• Open to AI / Machine Learning Internships (Remote or Kochi / Bengaluru)
+🏆 CertificationsExport to Sheets
