@@ -1,27 +1,39 @@
 Hi, I'm Lalith Kishore M 👋
 
-AI & Machine Learning Engineer focused on building, fine-tuning, and deploying low-latency NLP, Computer Vision, and LLM security microservices with PyTorch, TensorFlow, Hugging Face Transformers, and FastAPI.
+AI & Machine Learning Developer focused on building end-to-end Computer Vision, NLP Transformer and production FastAPI microservice projects.
+📍 Based in Kochi, India | 🎓 Completed the Machine Learning Specialization (DeepLearning.AI) and the Hugging Face LLM Course (Fundamentals & Fine-Tuning)
+
+🛠️ Tech Stack & Core Skills
+
+• Deep Learning & NLP: PyTorch, TensorFlow, Keras, KerasHub, Hugging Face Transformers, DistilBERT, DistilRoBERTa, MobileNetV3, Tokenization, Transfer Learning & Fine-Tuning
+• Model Optimization & Inference: PyTorch Dynamic INT8 Quantization, TFLite Quantization, ONNX, Confidence-Based Escalation, CPU/GPU Inference
+• Backend & Data Engineering: Python, FastAPI, Pydantic, REST APIs, SQL, NumPy, Pandas, Scikit-Learn, Git/GitHub
+
+🚀 Featured AI Engineering Projects
 
 
-🛠️ Tech Stack
+1. 🛡️ PromptVex: LLM Prompt Injection Firewall
 
-• Languages: Python, SQL, C
-• Deep Learning & LLMs: PyTorch, TensorFlow, Keras, KerasHub, Hugging Face Transformers, Scikit-Learn
-• Optimization & Serving: Dynamic INT8 Quantization, TFLite Post-Training Quantization, FastAPI, Pydantic, Uvicorn, Streamlit
-• Tools: Git, GitHub, Google Colab, Linux
+• Architecture: Fine-tuned DistilRoBERTa on deepset/prompt-injections with a custom PyTorch training loop (AdamW, linear warmup, gradient clipping).
+• Results: 90.5% accuracy, 100% precision, 81.7% recall and 0.90 F1 on held-out data.
+• Optimization: Dynamic INT8 quantization cut CPU latency from 64.33 ms to 39.60 ms (1.62x faster).
+• Production Features: FastAPI gateway with a standalone /scan endpoint (no API key needed) and a protected /chat endpoint that forwards safe prompts to Groq or Hugging Face.
+• Stack: PyTorch · Hugging Face Transformers · FastAPI
+• Links: GitHub · Model
 
-🚀 Featured Projects
+2. 🎫 SupportFlow AI: Multi-Task Ticket Triage & Urgency Router
 
+• Architecture: Fine-tuned a custom two-head DistilBERT Transformer (6 layers, 768 hidden dim) with parallel softmax output heads to jointly predict department routing (5 classes) and urgency priority (4 classes).
+• Production Features: Automated SLA response timers, human-in-the-loop confidence thresholding (< 65%) and real-time inference via FastAPI (/triage).
+• Stack: TensorFlow · KerasHub · DistilBERT · FastAPI · Pydantic
+• Links: GitHub
 
-Project	Architecture & Stack	Key Highlights
-🛡️ PromptVex — LLM Firewall
-	PyTorch, DistilRoBERTa, Dynamic INT8, FastAPI, Hugging Face Hub	Fine-tuned in native PyTorch (90.5% val acc, 1.00 precision); 1.62x faster CPU inference (64.3 ms → 39.6 ms) blocking prompt injections in /scan & /chat (Model)
-🎫 SupportFlow AI
-	TensorFlow, KerasHub, Two-Head DistilBERT, FastAPI	Multi-task Transformer routing ticket department & urgency in one forward pass with <65% confidence human escalation and SLA timers
-🌿 CropGuard AI
-	TensorFlow, MobileNetV3Small, TFLite Quantization, FastAPI	Plant disease classifier trained on 87,000+ leaf images across 38 classes and compressed via TFLite quantization for fast local CPU inference
+3. 🌿 CropGuard AI: Edge-Optimized Plant Disease Detection API
 
-🚀 Featured ProjectsExport to Sheets
+• Architecture: Fine-tuned MobileNetV3Small via transfer learning on 87,000+ plant leaf images across 38 disease classes.
+• Production Features: Compressed the model with TensorFlow Lite quantization for fast, low-memory CPU inference, served through FastAPI (/predict).
+• Stack: TensorFlow · MobileNetV3 · TFLite · FastAPI · Computer Vision
+• Links: GitHub
 
 🏆 Certifications
 
@@ -35,3 +47,9 @@ The LLM Course: Fine-tuning Language Models
 	Hugging Face	View Certificate
 
 🏆 CertificationsExport to Sheets
+
+📈 Currently Learning & Building
+
+• Mastering PyTorch and Hugging Face Transformer fine-tuning
+• Moving into LLMs, embeddings, vector databases (FAISS/Qdrant) and RAG systems
+• Open to AI / Machine Learning internships 
