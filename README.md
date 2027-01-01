@@ -37,11 +37,11 @@ and FastAPI microservice projects.
 
 ## 🏆 Certifications
 
-| Certification | Issuer |
-| :--- | :--- |
-| Machine Learning Specialization | DeepLearning.AI & Stanford Online (Andrew Ng) |
-| The LLM Course: Fundamentals of LLMs | Hugging Face |
-| The LLM Course: Fine-tuning Language Models | Hugging Face |
+| Certification | Issuer | Credential |
+| :--- | :--- | :--- |
+| Machine Learning Specialization | DeepLearning.AI & Stanford Online (Andrew Ng) | [View Certificate](ML_LINK) |
+| The LLM Course: Fundamentals of LLMs | Hugging Face | [View Certificate](FUNDAMENTALS%20OF%20LLMS.webp) |
+| The LLM Course: Fine-tuning Language Models | Hugging Face | [View Certificate](FINE_TUNING_LINK) |
 
 ## 📈 Currently Learning & Building
 
